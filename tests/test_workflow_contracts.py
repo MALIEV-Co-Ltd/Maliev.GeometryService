@@ -22,7 +22,7 @@ def test_validation_workflows_are_pinned_and_deployment_free() -> None:
     )
     assert "actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1" in workflow_text
     assert (
-        "actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97" in workflow_text
+        "actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0" in workflow_text
     )
     assert (
         "snok/install-poetry@a783c322200f0519c7926aa6faa857c4e23e9263" in workflow_text
